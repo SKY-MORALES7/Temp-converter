@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;;
+    background-image: url("assets/images/imageGF.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+h1{
+    color: steelblue;
+}
+
+form{
+    border: 1px solid rgba(128, 128, 128, 0.473);
+    background-color: #c7d5dad8 ;
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+#textBox{
+    
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid rgba(0, 0, 0, 0.37);
+    border-radius: 4px;
+    max-width: 250px;
+    outline: 0;
+    border: 0;
+
+}
+
+label{
+    font-size: 1.5em;
+    font-weight: bold;
+
+
+}
+
+button{
+    margin: 15px 20px;
+    background-color: #7abfb771;
+    font-size: 1.5em;
+    outline:0;
+    border: none;
+    padding: 10px 15px;
+    border-radius:5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color:#3e706a;
+
+}
+
+
+#result{
+    font-size: 1.75em;
+}
+
+
+
+form {
+    animation: slideFade 0.8s ease-out;
+}
+
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    form {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.6em;
+    }
+
+    #textBox {
+        width: 100%;
+        font-size: 1.5em;
+    }
+}
+
